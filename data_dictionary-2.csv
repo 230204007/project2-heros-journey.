@@ -1,0 +1,12 @@
+column,meaning,type,unit,allowed_range,missing_code
+member_id,Synthetic identifier,string,none,S0000–S1499,Not allowed
+join_date,Cohort entry,date,day,2026-01-01 to 2026-06-30,Not allowed
+city,Studio city,category,none,Almaty; Astana,Not allowed
+program,Training goal,category,none,STRONG; BURN; FITBODY; ATHLETE; LEGS_GLUTES; Unknown,Unknown
+visits_days_1_28,Early attendance,integer,sessions,0–28,Not allowed
+missed_week,Early missed-week flag (simulated proxy),integer,flag,0 or 1,Not allowed
+coach_contact,Early coach contact,integer,flag,0 or 1,Not allowed
+visits_days_29_56,Follow-up attendance (target A),integer,sessions,0 or greater,Not allowed
+inactive_days_29_56,Follow-up visits below 4 (target B),integer,flag,0 or 1,Not allowed
+target_sessions,Official first-month goal,integer,sessions,12,Not allowed
+attendance_group,Early target achievement,category,none,Below target; Met target,Not allowed
